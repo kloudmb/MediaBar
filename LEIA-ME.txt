@@ -1,0 +1,25 @@
+﻿MEDIABAR
+Controle para Spotify e volume por aplicativo na barra de tarefas. Criado por kloudmb.
+
+Precisa de: Windows 11 (64 bits) e o Spotify para computador.
+Windows 10 (1903 ou mais novo): em teste.
+Não precisa instalar nada.
+
+1. Botão direito no .zip > "Extrair tudo". Guarde a pasta num lugar fixo,
+   como Documentos.
+2. Abra MediaBar.exe. O Windows pode mostrar um aviso, porque o programa não
+   tem assinatura digital. Só continue se baixou da página oficial:
+   "Mais informações" > "Executar assim mesmo".
+3. Abra o Spotify e toque uma música.
+
+Volume: rode a roda do mouse em cima do controle.
+Mixer: o último botão do controle abre o volume de cada aplicativo.
+Jogos novos muito altos? Em Personalizar, ligue "Baixar o volume de apps novos".
+Personalizar: botão direito no controle, ou abra MediaBar.exe de novo.
+Sem a capa do álbum? No Spotify, ligue Configurações > Exibir >
+"Sobreposição de mídia", saia dele por completo e abra de novo.
+Algo errado? Botão direito > "Salvar diagnóstico" e envie o arquivo.
+Usava o SpotifyBar? Saia dele antes de abrir o MediaBar.
+Remover: desligue "Iniciar com o Windows", clique em Sair e apague a pasta.
+
+Não é afiliado ao Spotify. Spotify é marca da Spotify AB.
