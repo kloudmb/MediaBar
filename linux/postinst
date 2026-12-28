@@ -1,0 +1,10 @@
+#!/bin/sh
+# Mostra a orientação final a quem está usando o computador. Sem tela, só instala.
+[ "$1" = configure ] || exit 0
+sessao=$(loginctl show-seat seat0 -p ActiveSession --value 2>/dev/null)
+[ -n "$sessao" ] || exit 0
+pessoa=$(loginctl show-session "$sessao" -p Name --value 2>/dev/null)
+uid=$(id -u "$pessoa" 2>/dev/null) || exit 0
+runuser -u "$pessoa" -- env XDG_RUNTIME_DIR="/run/user/$uid" \
+    systemd-run --user --quiet --collect /usr/share/mediabar/bem-vindo.sh >/dev/null 2>&1
+exit 0
