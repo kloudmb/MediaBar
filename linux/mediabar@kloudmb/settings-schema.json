@@ -1,0 +1,25 @@
+{
+    "h-mostrar": { "type": "header", "description": "O que mostrar" },
+    "show-cover": { "type": "switch", "default": true, "description": "Capa do álbum", "tooltip": "A capa é baixada do endereço que o Spotify informa. Desligada, o MediaBar não acessa a internet." },
+    "show-text": { "type": "switch", "default": true, "description": "Música e artista" },
+    "show-skip": { "type": "switch", "default": true, "description": "Anterior e próxima" },
+    "show-slider": { "type": "switch", "default": true, "description": "Controle de volume" },
+    "show-percent": { "type": "switch", "default": true, "description": "Porcentagem do volume" },
+
+    "h-apps": { "type": "header", "description": "Volume dos aplicativos" },
+    "show-mixer": { "type": "switch", "default": true, "description": "Botão do mixer no painel" },
+    "limit-new": { "type": "switch", "default": false, "description": "Baixar o volume de apps novos", "tooltip": "Vale só na primeira vez que um app toca som, útil para jogos que começam a 100%. Depois, fica o volume que você escolher." },
+    "limit-volume": { "type": "scale", "default": 30, "min": 5, "max": 100, "step": 5, "description": "Volume inicial dos apps novos (%)", "dependency": "limit-new" },
+
+    "h-aparencia": { "type": "header", "description": "Aparência" },
+    "accent": { "type": "colorchooser", "default": "#1ED760", "description": "Cor de destaque" },
+    "text-width": { "type": "scale", "default": 130, "min": 60, "max": 320, "step": 5, "description": "Largura do texto" },
+    "slider-width": { "type": "scale", "default": 80, "min": 40, "max": 220, "step": 5, "description": "Largura do volume" },
+    "font-size": { "type": "scale", "default": 12, "min": 10, "max": 15, "step": 1, "description": "Tamanho da letra" },
+
+    "h-comportamento": { "type": "header", "description": "Comportamento" },
+    "volume-step": { "type": "scale", "default": 5, "min": 1, "max": 20, "step": 1, "description": "Roda do mouse muda (%)" },
+    "hide-closed": { "type": "switch", "default": true, "description": "Esconder com o Spotify fechado" },
+
+    "known-apps": { "type": "generic", "default": [] }
+}

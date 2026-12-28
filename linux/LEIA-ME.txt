@@ -1,0 +1,19 @@
+MEDIABAR PARA LINUX
+Controle para Spotify e volume por aplicativo no painel do Cinnamon. Criado por kloudmb.
+
+Precisa de: Cinnamon (padrão do Linux Mint) e o Spotify para computador.
+
+1. Num terminal aberto nesta pasta, rode:  ./instalar.sh
+2. Botão direito no painel > Miniaplicativos > procure MediaBar > clique em +.
+3. Abra o Spotify e toque uma música.
+
+Volume: rode a roda do mouse em cima do controle.
+Mixer: o último botão do controle abre o volume de cada aplicativo.
+Jogos novos muito altos? Em Configurar, ligue "Baixar o volume de apps novos".
+Personalizar: botão direito no controle > Configurar.
+A capa é baixada do endereço que o Spotify informa. Para não acessar a
+internet, desligue "Capa do álbum".
+Remover: botão direito no controle > Remover e apague a pasta
+~/.local/share/cinnamon/applets/mediabar@kloudmb
+
+Não é afiliado ao Spotify. Spotify é marca da Spotify AB.

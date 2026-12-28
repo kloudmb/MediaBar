@@ -13,6 +13,8 @@ Controle para Spotify e **volume por aplicativo** direto na barra de tarefas do 
 - Some em tela cheia; com o Spotify fechado, fica só o botão do mixer
 - Não pede login nem Premium, não acessa a internet e não coleta dados
 
+Também existe uma [versão para Linux](#linux), feita para o Cinnamon.
+
 ## Baixar
 
 1. Baixe o `MediaBar.zip` em **Releases** e extraia numa pasta fixa.
@@ -20,6 +22,25 @@ Controle para Spotify e **volume por aplicativo** direto na barra de tarefas do 
 3. Abra o Spotify e toque uma música.
 
 Funciona no Windows 11 de 64 bits. O Windows 10 (1903+) está em teste.
+
+## Linux
+
+A versão para Linux é um miniaplicativo do painel do **Cinnamon**, o ambiente padrão do Linux Mint. Não funciona em outros ambientes, como GNOME e KDE.
+
+![MediaBar no painel do Cinnamon](docs/linux.png)
+
+1. Baixe o `MediaBar-Linux.zip` em **Releases** e extraia.
+2. Num terminal aberto na pasta extraída, rode `./instalar.sh`. Não precisa de sudo.
+3. Clique com o botão direito no painel, abra **Miniaplicativos**, procure MediaBar e clique em **+**.
+
+Tem os mesmos controles, o mixer e o limite para apps novos. O que muda:
+
+- Posição e monitor são os do painel: arraste o miniaplicativo no modo de edição do painel. O tema também é o do painel.
+- Os ajustes ficam em botão direito → *Configurar*.
+- O Spotify do Linux entrega a capa como um endereço na internet, então ela é baixada de lá. Desligando *Capa do álbum*, nada é acessado.
+- Os apps são identificados pelo nome que informam ao servidor de som. Alguns, como certos jogos e apps feitos em Electron, podem aparecer com nome genérico e dividir a mesma linha.
+
+O código fica em [`linux/`](linux). Para rodar os testes: `cjs linux/testes.js`.
 
 ## Personalizar
 
@@ -53,7 +74,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 ## English
 
-A tiny Spotify controller that sits on the Windows 11 taskbar, with album art, a per-app volume mixer and an optional volume cap for newly launched apps (so new games don't blast at 100%). No login, no Premium, no network access. The interface is in Portuguese for now.
+A tiny Spotify controller that sits on the Windows 11 taskbar, with album art, a per-app volume mixer and an optional volume cap for newly launched apps (so new games don't blast at 100%). No login, no Premium, no network access. A Linux version is available as a Cinnamon panel applet; it downloads the album art from the address Spotify provides. The interface is in Portuguese for now.
 
 ## Créditos
 

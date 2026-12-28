@@ -33,3 +33,14 @@ lado, ajuste fino, monitor, partes visíveis, larguras, tamanho da letra, tema, 
 - Limita uma vez por app. Ajuste feito no painel encerra o limite para aquele app.
 - Ao ligar a opção, os apps já presentes viram conhecidos. A lista fica em apps-conhecidos.txt.
 - Spotify e sons do Windows ficam de fora do limite.
+
+## Versão para Linux
+
+**Abordagens**
+- Miniaplicativo do Cinnamon (**escolhida**): o painel já resolve posição, monitor, tela cheia, tema e início automático. Só funciona no Cinnamon.
+- Janela sobre o painel, como no Windows: serviria a mais ambientes, mas teria de adivinhar o espaço livre em cada um e não funciona bem no Wayland.
+
+**Regras**
+- Música e controles pelo MPRIS; volume pelo Cvc, a mesma biblioteca do applet de som do Cinnamon.
+- Roda dentro do processo do Cinnamon: D-Bus, capa e rede são sempre assíncronos, e tudo é desligado ao remover.
+- O limite para apps novos segue as mesmas regras do Windows (`linux/mediabar@kloudmb/logica.js`).
