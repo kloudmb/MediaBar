@@ -29,9 +29,10 @@ A versão para Linux é um miniaplicativo do painel do **Cinnamon**, o ambiente 
 
 ![MediaBar no painel do Cinnamon](docs/linux.png)
 
-1. Baixe o `MediaBar-Linux.zip` em **Releases** e extraia.
-2. Num terminal aberto na pasta extraída, rode `./instalar.sh`. Não precisa de sudo.
-3. Clique com o botão direito no painel, abra **Miniaplicativos**, procure MediaBar e clique em **+**.
+1. Baixe o `.deb` em **Releases**, dê dois cliques e clique em **Instalar**.
+2. Clique com o botão direito no painel, abra **Miniaplicativos**, procure MediaBar e clique em **+**.
+
+Prefere não usar o `.deb`? Baixe o `MediaBar-Linux.zip`, extraia e rode `./instalar.sh` num terminal aberto na pasta. Não precisa de sudo.
 
 Tem os mesmos controles, o mixer e o limite para apps novos. O que muda:
 
@@ -40,7 +41,7 @@ Tem os mesmos controles, o mixer e o limite para apps novos. O que muda:
 - O Spotify do Linux entrega a capa como um endereço na internet, então ela é baixada de lá. Desligando *Capa do álbum*, nada é acessado.
 - Os apps são identificados pelo nome que informam ao servidor de som. Alguns, como certos jogos e apps feitos em Electron, podem aparecer com nome genérico e dividir a mesma linha.
 
-O código fica em [`linux/`](linux). Para rodar os testes: `cjs linux/testes.js`.
+O código fica em [`linux/`](linux). Para rodar os testes: `cjs linux/testes.js`. Para gerar o `.deb`: `linux/criar-deb.sh`.
 
 ## Personalizar
 
